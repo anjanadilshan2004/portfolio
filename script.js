@@ -1,5 +1,5 @@
 // =================================
-// KAVEESHA MESITH PORTFOLIO
+// ANJANA DILSHAN PORTFOLIO
 // MAIN INTERACTIONS
 // =================================
 
@@ -10,7 +10,7 @@ const body = document.body;
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = themeToggle.querySelector("iconify-icon");
 
-const savedTheme = localStorage.getItem("km-theme");
+const savedTheme = localStorage.getItem("anjana-portfolio-theme");
 
 if (savedTheme) {
     body.classList.toggle("light", savedTheme === "light");
@@ -37,7 +37,7 @@ themeToggle.addEventListener("click", () => {
     body.classList.toggle("light");
 
     localStorage.setItem(
-        "km-theme",
+        "anjana-portfolio-theme",
         body.classList.contains("light") ? "light" : "dark"
     );
 
@@ -272,3 +272,33 @@ document.addEventListener("keydown", event => {
     }
 
 });
+
+// CONTACT FORM — OPEN THE VISITOR'S EMAIL APP
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", event => {
+        event.preventDefault();
+
+        if (!contactForm.reportValidity()) return;
+
+        const formData = new FormData(contactForm);
+        const name = String(formData.get("name") || "").trim();
+        const email = String(formData.get("email") || "").trim();
+        const subject = String(formData.get("subject") || "").trim() || "Portfolio enquiry";
+        const message = String(formData.get("message") || "").trim();
+
+        const body = [
+            "Name: " + name,
+            "Email: " + email,
+            "",
+            message
+        ].join("\n");
+
+        const mailto = "mailto:anjanadilshan4626@gmail.com"
+            + "?subject=" + encodeURIComponent(subject)
+            + "&body=" + encodeURIComponent(body);
+
+        window.location.href = mailto;
+    });
+}
