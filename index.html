@@ -4,7 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0b1014">
-    <title>Anjana Dilshan</title>
+    <meta name="description" content="Anjana Dilshan — University of Vavuniya undergraduate, UI/UX designer and software developer. Explore projects, skills and contact details.">
+    <meta property="og:title" content="Anjana Dilshan | Portfolio">
+    <meta property="og:description" content="Explore Anjana Dilshan’s software development, UI/UX design and university projects.">
+    <meta property="og:type" content="website">
+    <title>Anjana Dilshan | Portfolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -37,7 +41,7 @@
                 <iconify-icon icon="solar:sun-bold"></iconify-icon>
             </button>
 
-            <button id="menuToggle" class="menu-btn" aria-label="Open menu">
+            <button id="menuToggle" class="menu-btn" aria-label="Open menu" aria-expanded="false">
                 <iconify-icon icon="solar:hamburger-menu-bold"></iconify-icon>
             </button>
         </div>
@@ -97,11 +101,8 @@
                 <div class="hero-social">
                     <span>FOLLOW MY JOURNEY</span>
                     <div class="social-line"></div>
-                    <a href="YOUR_GITHUB_LINK" target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/anjanadilshan2004" target="_blank" rel="noopener noreferrer">
                         <iconify-icon icon="mdi:github"></iconify-icon>
-                    </a>
-                    <a href="YOUR_LINKEDIN_LINK" target="_blank" rel="noopener noreferrer">
-                        <iconify-icon icon="mdi:linkedin"></iconify-icon>
                     </a>
                 </div>
             </div>
@@ -440,10 +441,7 @@
                             <span>SQL</span>
                             <span>Windows Forms</span>
                         </div>
-                        <a href="#" class="project-link">
-                            Project Details
-                            <iconify-icon icon="solar:arrow-up-right-bold"></iconify-icon>
-                        </a>
+                        <div class="project-link"><span>Project Showcase</span><iconify-icon icon="solar:gallery-bold"></iconify-icon></div>
                     </div>
                 </article>
 
@@ -467,10 +465,7 @@
                             <span>C Programming</span>
                             <span>OS Pipes</span>
                         </div>
-                        <a href="#" class="project-link">
-                            Project Details
-                            <iconify-icon icon="solar:arrow-up-right-bold"></iconify-icon>
-                        </a>
+                        <div class="project-link"><span>Project Showcase</span><iconify-icon icon="solar:gallery-bold"></iconify-icon></div>
                     </div>
                 </article>
 
@@ -494,10 +489,7 @@
                             <span>Figma</span>
                             <span>UI/UX</span>
                         </div>
-                        <a href="#" class="project-link">
-                            Project Details
-                            <iconify-icon icon="solar:arrow-up-right-bold"></iconify-icon>
-                        </a>
+                        <div class="project-link"><span>Project Showcase</span><iconify-icon icon="solar:gallery-bold"></iconify-icon></div>
                     </div>
                 </article>
 
@@ -559,23 +551,19 @@
                     </a>
 
                     <div class="contact-socials">
-                        <a href="YOUR_GITHUB_LINK" aria-label="GitHub">
+                        <a href="https://github.com/anjanadilshan2004" aria-label="GitHub">
                             <iconify-icon icon="mdi:github"></iconify-icon>
-                        </a>
-                        <a href="YOUR_LINKEDIN_LINK" aria-label="LinkedIn">
-                            <iconify-icon icon="mdi:linkedin"></iconify-icon>
                         </a>
                     </div>
 
                 </div>
 
-                <form class="contact-form glass-panel reveal"
-                      action="https://formspree.io/f/YOUR_FORM_ID"
-                      method="POST">
+                <form id="contactForm" class="contact-form glass-panel reveal" action="#" method="post">
 
                     <div class="form-heading">
                         <span>YOUR MESSAGE</span>
                         <h3>Send me a message.</h3>
+                        <p class="form-note">Your email app will open with your message ready to send.</p>
                     </div>
 
                     <label>
@@ -604,7 +592,7 @@
                     </label>
 
                     <button type="submit" class="btn btn-primary submit-btn">
-                        Send Message
+                        Open Email App
                         <iconify-icon icon="solar:plain-bold"></iconify-icon>
                     </button>
 
